@@ -1,6 +1,6 @@
-# 🏦 Application de Gestion de Microfinance (v2.0)
+# 🏦 Application de Gestion CrystalEyes (v2.0)
 
-Une application web moderne, complète et interactive développée avec React pour la gestion d'une institution de microfinance. Elle inclut une vitrine publique, un espace client sécurisé et un tableau de bord complet d'administration.
+Une application web moderne, complète et interactive développée avec React pour la gestion de l'institution CrystalEyes. Elle inclut une vitrine publique, un espace client sécurisé et un tableau de bord complet d'administration.
 
 ---
 
@@ -62,7 +62,7 @@ L'application est divisée en trois grands environnements :
 La base de données tourne en mémoire. Un faux système d'authentification a été codé pour vous permettre de tester les environnements. *Le mot de passe importe peu (tapez "1234" par exemple).*
 
 **Accès Administrateur / Agent** :
-- **Email** : `admin@microfinance.tg`
+- **Email** : `admin@crystaleyes.tg`
 
 **Accès Client** :
 - **Email** : `jean.dupont@email.com` (ou tout autre email listé dans la vue Membres).

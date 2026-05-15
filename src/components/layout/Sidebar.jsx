@@ -16,7 +16,7 @@ export default function Sidebar() {
     <aside className="sidebar glass-panel">
       <div className="sidebar-logo">
         <div className="logo-icon">M</div>
-        <h2>MicroFinance</h2>
+        <h2>CrystalEyes</h2>
       </div>
       
       <nav className="sidebar-nav">

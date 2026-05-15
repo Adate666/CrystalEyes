@@ -19,7 +19,7 @@ export default function ClientLayout() {
       <header className="header glass-panel" style={{ margin: '1rem 2rem', width: 'auto' }}>
         <div className="navbar-logo">
           <Shield size={24} className="logo-icon-public" />
-          <h2>MicroFinance</h2>
+          <h2>CrystalEyes</h2>
         </div>
         
         <div className="header-actions">

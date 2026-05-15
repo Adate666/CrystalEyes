@@ -32,7 +32,7 @@ export default function PublicLayout() {
       <nav className="public-navbar glass-panel">
         <div className="navbar-logo">
           <Shield size={24} className="logo-icon-public" />
-          <h2>MicroFinance</h2>
+          <h2>CrystalEyes</h2>
         </div>
         
         <div className="navbar-links">
@@ -53,7 +53,7 @@ export default function PublicLayout() {
         <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
           <div className="input-group">
             <label className="input-label">Adresse Email</label>
-            <input type="email" required className="input-field" placeholder="admin@microfinance.tg" value={loginForm.email} onChange={e => setLoginForm({...loginForm, email: e.target.value})} />
+            <input type="email" required className="input-field" placeholder="admin@crystaleyes.tg" value={loginForm.email} onChange={e => setLoginForm({...loginForm, email: e.target.value})} />
           </div>
           <div className="input-group">
             <label className="input-label">Mot de passe</label>

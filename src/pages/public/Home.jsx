@@ -8,7 +8,7 @@ export default function Home() {
       <section className="hero-section">
         <div className="hero-content">
           <span className="badge-pill">Nouveau: Application v2.0</span>
-          <h1 className="hero-title">Gérez votre Microfinance avec <span className="text-gradient">Excellence</span></h1>
+          <h1 className="hero-title">Gérez votre activité avec <span className="text-gradient">CrystalEyes</span></h1>
           <p className="hero-subtitle">
             Une plateforme tout-en-un pour suivre vos prêts, épargnes et membres avec une interface moderne et sécurisée.
           </p>

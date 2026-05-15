@@ -14,7 +14,7 @@ export const AppProvider = ({ children }) => {
     { id: 'MB-003', name: 'Koffi Ahmed', email: 'koffi.ahmed@email.com', phone: '+228 92 34 56 78', status: 'Inactif', joinDate: '20 Mar 2026', role: 'Client' },
     { id: 'MB-004', name: 'Amina Diallo', email: 'amina.diallo@email.com', phone: '+228 93 45 67 89', status: 'Actif', joinDate: '10 Avr 2026', role: 'Client' },
     { id: 'MB-005', name: 'Paul Pogba', email: 'paul.pogba@email.com', phone: '+228 94 56 78 90', status: 'En attente', joinDate: '14 Mai 2026', role: 'Client' },
-    { id: 'AG-001', name: 'Admin Système', email: 'admin@microfinance.tg', phone: '+228 00 00 00 00', status: 'Actif', joinDate: '01 Jan 2026', role: 'Admin' },
+    { id: 'AG-001', name: 'Admin Système', email: 'admin@crystaleyes.tg', phone: '+228 00 00 00 00', status: 'Actif', joinDate: '01 Jan 2026', role: 'Admin' },
   ]);
 
   const [loans, setLoans] = useState([

@@ -29,7 +29,7 @@ export default function Contact() {
             </div>
             <div className="info-item">
               <Mail className="info-icon" />
-              <span>contact@microfinance.tg</span>
+              <span>contact@crystaleyes.tg</span>
             </div>
             <div className="info-item">
               <MapPin className="info-icon" />
