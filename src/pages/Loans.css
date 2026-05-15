@@ -1,0 +1,59 @@
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.overview-card {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.overview-card p {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.overview-card h3 {
+  font-size: 1.75rem;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.mt-4 {
+  margin-top: 1.5rem;
+}
+
+.text-primary {
+  color: var(--primary-color);
+}
+
+.text-danger {
+  color: var(--danger-color);
+  font-weight: 500;
+}
+
+/* Inheriting statuses from Members.css concept */
+.status-en-cours {
+  background-color: rgba(6, 182, 212, 0.1);
+  color: var(--primary-color);
+}
+
+.status-approuvé {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+}
+
+.status-en-retard {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--danger-color);
+}
+
+.status-rejeté {
+  background-color: var(--surface-border);
+  color: var(--text-secondary);
+}
+
+.icon-btn-small.success:hover {
+  color: var(--success-color);
+}
