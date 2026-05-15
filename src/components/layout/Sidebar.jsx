@@ -1,10 +1,10 @@
 import React from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, Users, CreditCard, PiggyBank, Settings, LogOut } from 'lucide-react';
+import { LayoutDashboard, Users, CreditCard, PiggyBank, Settings, LogOut, X } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import './Sidebar.css';
 
-export default function Sidebar() {
+export default function Sidebar({ isOpen, setIsOpen }) {
   const { logout } = useAuth();
   const navigate = useNavigate();
 
@@ -13,10 +13,15 @@ export default function Sidebar() {
     navigate('/');
   };
   return (
-    <aside className="sidebar glass-panel">
+    <aside className={`sidebar glass-panel ${isOpen ? 'open' : ''}`}>
       <div className="sidebar-logo">
-        <div className="logo-icon">M</div>
+        <div className="logo-icon">C</div>
         <h2>CrystalEyes</h2>
+        {isOpen && (
+          <button className="icon-btn mobile-close-btn" onClick={() => setIsOpen(false)}>
+            <X size={24} />
+          </button>
+        )}
       </div>
       
       <nav className="sidebar-nav">

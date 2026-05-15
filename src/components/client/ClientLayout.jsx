@@ -1,11 +1,13 @@
 import React from 'react';
 import { Outlet, useNavigate } from 'react-router-dom';
-import { Shield, LogOut, User } from 'lucide-react';
+import { Shield, LogOut, User, Sun, Moon } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import { useTheme } from '../../context/ThemeContext';
 import '../layout/Header.css'; // Reusing header styles
 
 export default function ClientLayout() {
   const { currentUser, logout } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const navigate = useNavigate();
 
   const handleLogout = () => {
@@ -23,6 +25,9 @@ export default function ClientLayout() {
         </div>
         
         <div className="header-actions">
+          <button className="icon-btn" onClick={toggleTheme} title="Changer le thème" style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-secondary)' }}>
+            {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
+          </button>
           <div className="user-profile">
             <div className="avatar">
               <User size={20} />

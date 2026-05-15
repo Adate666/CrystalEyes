@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
-import { Bell, Search, User, CheckCircle } from 'lucide-react';
+import { Bell, Search, User, CheckCircle, Menu, Sun, Moon } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
+import { useTheme } from '../../context/ThemeContext';
 import './Header.css';
 
-export default function Header() {
+export default function Header({ toggleSidebar }) {
   const { notifications, markNotificationsAsRead } = useApp();
+  const { theme, toggleTheme } = useTheme();
   const [showNotifications, setShowNotifications] = useState(false);
 
   const unreadCount = notifications.filter(n => !n.isRead).length;
@@ -17,13 +19,23 @@ export default function Header() {
   };
 
   return (
-    <header className="header glass-panel">
-      <div className="search-bar">
-        <Search size={18} className="search-icon" />
-        <input type="text" placeholder="Rechercher un membre, un prêt..." className="search-input" />
+    <header className="header">
+      <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+        {toggleSidebar && (
+          <button className="icon-btn mobile-menu-btn" onClick={toggleSidebar}>
+            <Menu size={24} />
+          </button>
+        )}
+        <div className="search-bar">
+          <Search size={18} className="search-icon" />
+          <input type="text" placeholder="Rechercher..." className="search-input" />
+        </div>
       </div>
       
       <div className="header-actions">
+        <button className="icon-btn" onClick={toggleTheme} title="Changer le thème">
+          {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
+        </button>
         <div style={{ position: 'relative' }}>
           <button className="icon-btn" onClick={toggleNotifications}>
             <Bell size={20} />

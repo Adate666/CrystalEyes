@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { ToastProvider } from './context/ToastContext';
 import { AuthProvider, useAuth } from './context/AuthContext';
+import { ThemeProvider } from './context/ThemeContext';
 
 // Layouts
 import PublicLayout from './components/layout/PublicLayout';
@@ -73,15 +74,17 @@ function AppRoutes() {
 
 function App() {
   return (
-    <ToastProvider>
-      <AppProvider>
-        <AuthProvider>
-          <BrowserRouter>
-            <AppRoutes />
-          </BrowserRouter>
-        </AuthProvider>
-      </AppProvider>
-    </ToastProvider>
+    <ThemeProvider>
+      <ToastProvider>
+        <AppProvider>
+          <AuthProvider>
+            <BrowserRouter>
+              <AppRoutes />
+            </BrowserRouter>
+          </AuthProvider>
+        </AppProvider>
+      </ToastProvider>
+    </ThemeProvider>
   );
 }
 

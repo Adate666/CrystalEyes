@@ -15,7 +15,8 @@
 }
 
 .modal-content {
-  width: 100%;
+  width: calc(100% - 2rem);
+  margin: 1rem;
   max-width: 500px;
   max-height: 90vh;
   overflow-y: auto;
